@@ -1,0 +1,53 @@
+# =============================================================================
+# Tilora (Тилёра) — Git Configuration (Public BlackBox v2 Release)
+# =============================================================================
+
+# 1. Protect Proprietary Source Code, Prompts, Keys & Datasets
+app/
+scripts/
+.security/
+assets/
+dictionaries/
+uzbek-language-corpus/
+installer/
+dictionary_index.txt
+tilora_origin_chat.md
+tilora_sft*.jsonl
+run_dev.bat
+Tilora.spec
+
+# 2. Distribution: Track ONLY the signed & encrypted BlackBox container
+dist/*
+!dist/Tilora.bbx
+
+# 3. Python Caches, Build Artifacts & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+env/
+venv/
+ENV/
+build/
+*.egg-info/
+.pytest_cache/
+
+# 4. Local Databases, User Data & Logs
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+uploads/
+scratch/
+logs/
+*.log
+
+# 5. IDE & OS artifacts
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
